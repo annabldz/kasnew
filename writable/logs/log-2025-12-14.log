@@ -1,0 +1,12 @@
+CRITICAL - 2025-12-14 01:38:23 --> Attempt to read property "foto" on null
+#0 I:\My Drive\kas\app\Views\kas\admin\header.php(70): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Attempt to read...', 'I:\\My Drive\\kas...', 70)
+#1 I:\My Drive\kas\system\View\View.php(210): include('I:\\My Drive\\kas...')
+#2 I:\My Drive\kas\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 I:\My Drive\kas\system\Common.php(1089): CodeIgniter\View\View->render('kas/admin/heade...', Array, true)
+#4 I:\My Drive\kas\app\Controllers\Kas\Chatbot.php(45): view('kas/admin/heade...', Array)
+#5 I:\My Drive\kas\system\CodeIgniter.php(832): App\Controllers\Kas\Chatbot->index()
+#6 I:\My Drive\kas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Kas\Chatbot))
+#7 I:\My Drive\kas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 I:\My Drive\kas\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 I:\My Drive\kas\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\kas...')
+#10 {main}

@@ -1,0 +1,98 @@
+CRITICAL - 2025-10-16 16:15:29 --> You must set the database table to be used with your query.
+#0 I:\My Drive\kas\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 I:\My Drive\kas\system\Model.php(722): CodeIgniter\Model->builder()
+#2 I:\My Drive\kas\app\Controllers\Kas\Anggaran.php(29): CodeIgniter\Model->__call('anggaran', Array)
+#3 I:\My Drive\kas\system\CodeIgniter.php(832): App\Controllers\Kas\Anggaran->index()
+#4 I:\My Drive\kas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Kas\Anggaran))
+#5 I:\My Drive\kas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 I:\My Drive\kas\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#7 I:\My Drive\kas\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\kas...')
+#8 {main}
+ERROR - 2025-10-16 16:42:22 --> Unknown column 'transaksi.id_transaksi' in 'where clause'
+CRITICAL - 2025-10-16 16:42:22 --> Call to a member function getRow() on bool
+#0 I:\My Drive\kas\app\Controllers\Kas\Anggaran.php(71): App\Models\Kas\M_belajar->janggaran(Array)
+#1 I:\My Drive\kas\system\CodeIgniter.php(832): App\Controllers\Kas\Anggaran->edit('1')
+#2 I:\My Drive\kas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Kas\Anggaran))
+#3 I:\My Drive\kas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 I:\My Drive\kas\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 I:\My Drive\kas\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\kas...')
+#6 {main}
+ERROR - 2025-10-16 16:44:26 --> Table 'olimpiade.website' doesn't exist
+CRITICAL - 2025-10-16 16:44:26 --> Uncaught Error: Call to a member function getRow() on bool in I:\My Drive\kas\app\Views\errors\html\error_404.php:15
+Stack trace:
+#0 I:\My Drive\kas\system\Debug\Exceptions.php(234): include()
+#1 I:\My Drive\kas\system\Debug\Exceptions.php(237): CodeIgniter\Debug\Exceptions->CodeIgniter\Debug\{closure}()
+#2 I:\My Drive\kas\system\Debug\Exceptions.php(121): CodeIgniter\Debug\Exceptions->render(Object(CodeIgniter\Exceptions\PageNotFoundException), 404)
+#3 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler(Object(CodeIgniter\Exceptions\PageNotFoundException))
+#4 {main}
+  thrown
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+ERROR - 2025-10-16 16:44:36 --> Unknown column 'deleted_at' in 'field list'
+ERROR - 2025-10-16 16:44:46 --> Unknown column 'anggaran.status' in 'where clause'
+CRITICAL - 2025-10-16 16:44:46 --> Call to a member function getResult() on bool
+#0 I:\My Drive\kas\app\Controllers\Kas\Anggaran.php(50): App\Models\Kas\M_belajar->anggarandelete()
+#1 I:\My Drive\kas\system\CodeIgniter.php(832): App\Controllers\Kas\Anggaran->deleted()
+#2 I:\My Drive\kas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Kas\Anggaran))
+#3 I:\My Drive\kas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 I:\My Drive\kas\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 I:\My Drive\kas\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\kas...')
+#6 {main}
+ERROR - 2025-10-16 16:45:51 --> Table 'olimpiade.website' doesn't exist
+CRITICAL - 2025-10-16 16:45:51 --> Uncaught Error: Call to a member function getRow() on bool in I:\My Drive\kas\app\Views\errors\html\error_404.php:15
+Stack trace:
+#0 I:\My Drive\kas\system\Debug\Exceptions.php(234): include()
+#1 I:\My Drive\kas\system\Debug\Exceptions.php(237): CodeIgniter\Debug\Exceptions->CodeIgniter\Debug\{closure}()
+#2 I:\My Drive\kas\system\Debug\Exceptions.php(121): CodeIgniter\Debug\Exceptions->render(Object(CodeIgniter\Exceptions\PageNotFoundException), 404)
+#3 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler(Object(CodeIgniter\Exceptions\PageNotFoundException))
+#4 {main}
+  thrown
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+ERROR - 2025-10-16 16:46:01 --> Unknown column 'deleted_at' in 'field list'
+ERROR - 2025-10-16 16:48:24 --> Table 'olimpiade.website' doesn't exist
+CRITICAL - 2025-10-16 16:48:24 --> Uncaught Error: Call to a member function getRow() on bool in I:\My Drive\kas\app\Views\errors\html\error_404.php:15
+Stack trace:
+#0 I:\My Drive\kas\system\Debug\Exceptions.php(234): include()
+#1 I:\My Drive\kas\system\Debug\Exceptions.php(237): CodeIgniter\Debug\Exceptions->CodeIgniter\Debug\{closure}()
+#2 I:\My Drive\kas\system\Debug\Exceptions.php(121): CodeIgniter\Debug\Exceptions->render(Object(CodeIgniter\Exceptions\PageNotFoundException), 404)
+#3 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler(Object(CodeIgniter\Exceptions\PageNotFoundException))
+#4 {main}
+  thrown
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+CRITICAL - 2025-10-16 16:48:44 --> Undefined property: stdClass::$nama
+#0 I:\My Drive\kas\app\Views\kas\anggaran\deleted.php(47): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined prope...', 'I:\\My Drive\\kas...', 47)
+#1 I:\My Drive\kas\system\View\View.php(210): include('I:\\My Drive\\kas...')
+#2 I:\My Drive\kas\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 I:\My Drive\kas\system\Common.php(1089): CodeIgniter\View\View->render('kas/anggaran/de...', Array, true)
+#4 I:\My Drive\kas\app\Controllers\Kas\Anggaran.php(60): view('kas/anggaran/de...', Array)
+#5 I:\My Drive\kas\system\CodeIgniter.php(832): App\Controllers\Kas\Anggaran->deleted()
+#6 I:\My Drive\kas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Kas\Anggaran))
+#7 I:\My Drive\kas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 I:\My Drive\kas\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 I:\My Drive\kas\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\kas...')
+#10 {main}
+ERROR - 2025-10-16 16:50:09 --> Table 'olimpiade.website' doesn't exist
+CRITICAL - 2025-10-16 16:50:10 --> Uncaught Error: Call to a member function getRow() on bool in I:\My Drive\kas\app\Views\errors\html\error_404.php:15
+Stack trace:
+#0 I:\My Drive\kas\system\Debug\Exceptions.php(234): include()
+#1 I:\My Drive\kas\system\Debug\Exceptions.php(237): CodeIgniter\Debug\Exceptions->CodeIgniter\Debug\{closure}()
+#2 I:\My Drive\kas\system\Debug\Exceptions.php(121): CodeIgniter\Debug\Exceptions->render(Object(CodeIgniter\Exceptions\PageNotFoundException), 404)
+#3 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler(Object(CodeIgniter\Exceptions\PageNotFoundException))
+#4 {main}
+  thrown
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+CRITICAL - 2025-10-16 16:50:58 --> Undefined property: stdClass::$nama
+#0 I:\My Drive\kas\app\Views\kas\transaksi\deleted.php(46): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined prope...', 'I:\\My Drive\\kas...', 46)
+#1 I:\My Drive\kas\system\View\View.php(210): include('I:\\My Drive\\kas...')
+#2 I:\My Drive\kas\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 I:\My Drive\kas\system\Common.php(1089): CodeIgniter\View\View->render('kas/transaksi/d...', Array, true)
+#4 I:\My Drive\kas\app\Controllers\Kas\Transaksi.php(60): view('kas/transaksi/d...', Array)
+#5 I:\My Drive\kas\system\CodeIgniter.php(832): App\Controllers\Kas\Transaksi->deleted()
+#6 I:\My Drive\kas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Kas\Transaksi))
+#7 I:\My Drive\kas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 I:\My Drive\kas\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 I:\My Drive\kas\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\kas...')
+#10 {main}

@@ -1,0 +1,61 @@
+CRITICAL - 2025-12-13 20:55:08 --> Class "App\Controllers\BaseController" not found
+#0 I:\My Drive\kas\system\Autoloader\Autoloader.php(264): include_once()
+#1 I:\My Drive\kas\system\Autoloader\Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile('I:\\My Drive\\kas...')
+#2 I:\My Drive\kas\system\Autoloader\Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers...')
+#3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers...')
+#4 I:\My Drive\kas\system\CodeIgniter.php(797): class_exists('\\App\\Controller...', true)
+#5 I:\My Drive\kas\system\CodeIgniter.php(406): CodeIgniter\CodeIgniter->startController()
+#6 I:\My Drive\kas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 I:\My Drive\kas\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#8 I:\My Drive\kas\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\kas...')
+#9 {main}
+CRITICAL - 2025-12-13 21:03:18 --> Invalid file: login.php
+#0 I:\My Drive\kas\system\View\View.php(198): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('login.php')
+#1 I:\My Drive\kas\system\Common.php(1089): CodeIgniter\View\View->render('login', Array, true)
+#2 I:\My Drive\kas\app\Controllers\Login.php(21): view('login', Array)
+#3 I:\My Drive\kas\system\CodeIgniter.php(832): App\Controllers\Login->index()
+#4 I:\My Drive\kas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+#5 I:\My Drive\kas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 I:\My Drive\kas\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#7 I:\My Drive\kas\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\kas...')
+#8 {main}
+CRITICAL - 2025-12-13 21:58:30 --> Attempt to read property "foto" on null
+#0 I:\My Drive\kas\app\Views\olimpiade\admin\header.php(69): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Attempt to read...', 'I:\\My Drive\\kas...', 69)
+#1 I:\My Drive\kas\system\View\View.php(210): include('I:\\My Drive\\kas...')
+#2 I:\My Drive\kas\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 I:\My Drive\kas\system\Common.php(1089): CodeIgniter\View\View->render('olimpiade/admin...', Array, true)
+#4 I:\My Drive\kas\app\Controllers\Olimpiade\Dashboard.php(43): view('olimpiade/admin...', Array)
+#5 I:\My Drive\kas\system\CodeIgniter.php(832): App\Controllers\Olimpiade\Dashboard->index()
+#6 I:\My Drive\kas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Olimpiade\Dashboard))
+#7 I:\My Drive\kas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 I:\My Drive\kas\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 I:\My Drive\kas\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\kas...')
+#10 {main}
+CRITICAL - 2025-12-13 21:59:08 --> Attempt to read property "foto" on null
+#0 I:\My Drive\kas\app\Views\olimpiade\admin\header.php(69): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Attempt to read...', 'I:\\My Drive\\kas...', 69)
+#1 I:\My Drive\kas\system\View\View.php(210): include('I:\\My Drive\\kas...')
+#2 I:\My Drive\kas\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 I:\My Drive\kas\system\Common.php(1089): CodeIgniter\View\View->render('olimpiade/admin...', Array, true)
+#4 I:\My Drive\kas\app\Controllers\Olimpiade\Dashboard.php(43): view('olimpiade/admin...', Array)
+#5 I:\My Drive\kas\system\CodeIgniter.php(832): App\Controllers\Olimpiade\Dashboard->index()
+#6 I:\My Drive\kas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Olimpiade\Dashboard))
+#7 I:\My Drive\kas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 I:\My Drive\kas\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 I:\My Drive\kas\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\kas...')
+#10 {main}
+CRITICAL - 2025-12-13 21:59:13 --> Attempt to read property "foto" on null
+#0 I:\My Drive\kas\app\Views\olimpiade\admin\header.php(69): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Attempt to read...', 'I:\\My Drive\\kas...', 69)
+#1 I:\My Drive\kas\system\View\View.php(210): include('I:\\My Drive\\kas...')
+#2 I:\My Drive\kas\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 I:\My Drive\kas\system\Common.php(1089): CodeIgniter\View\View->render('olimpiade/admin...', Array, true)
+#4 I:\My Drive\kas\app\Controllers\Olimpiade\Dashboard.php(43): view('olimpiade/admin...', Array)
+#5 I:\My Drive\kas\system\CodeIgniter.php(832): App\Controllers\Olimpiade\Dashboard->index()
+#6 I:\My Drive\kas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Olimpiade\Dashboard))
+#7 I:\My Drive\kas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 I:\My Drive\kas\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 I:\My Drive\kas\system\Commands\Server\rewrite.php(43): require_once('I:\\My Drive\\kas...')
+#10 {main}
+ERROR - 2025-12-13 22:01:14 --> Table 'olimpiade.website' doesn't exist
+ERROR - 2025-12-13 22:44:12 --> Table 'olimpiade.website' doesn't exist
+ERROR - 2025-12-13 22:44:25 --> Table 'olimpiade.website' doesn't exist
+ERROR - 2025-12-13 22:44:26 --> Table 'olimpiade.website' doesn't exist
